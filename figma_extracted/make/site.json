@@ -1,0 +1,10 @@
+{
+  "description": "Helps college students report and find lost belongings, submit ownership claims, and track updates while administrators manage items, claims, and returns.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
